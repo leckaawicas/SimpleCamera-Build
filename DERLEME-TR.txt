@@ -1,0 +1,18 @@
+SIMPLECAMERA - VISUAL STUDIO OLMADAN DERLEME
+
+Bu ZIP'e GitHub Actions derleme iş akışı eklendi. Ancak gönderdiğin orijinal kaynak ZIP'inde
+external/scripthook_sdk/lib/ScriptHookV.lib dosyası bulunmuyor. Projenin .vcxproj dosyası bu
+kütüphaneyi zorunlu olarak bağlıyor. Bu nedenle eksik dosya olmadan derleme tamamlanamaz.
+
+Yapılacaklar:
+1. ZIP'i GitHub'da kendi hesabına yeni bir repository olarak yükle.
+2. ScriptHookV SDK'yı yalnızca resmi dev-c.com/gtav/scripthookv/ sayfasından edin.
+3. SDK içindeki ScriptHookV.lib dosyasını repository içinde
+   external/scripthook_sdk/lib/ScriptHookV.lib konumuna ekle.
+4. GitHub repository sayfasında Actions sekmesine gir.
+5. "Build SimpleCamera ASI" iş akışını seçip Run workflow düğmesine bas.
+6. İşlem başarılı olursa çalışmanın altındaki Artifacts bölümünden
+   SimpleCamera-ASI dosyasını indir. İçinden SimpleCamera.asi çıkar.
+
+Not: ScriptHookV SDK'yı veya ScriptHookV.dll dosyasını bu pakete eklemedim.
+Resmi SDK'nın kullanım ve dağıtım koşullarına uy.
